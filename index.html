@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeadXtractor | Prospecção Inteligente</title>
+    
+    <!-- Tailwind CSS para Design Moderno -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- AOS para Animações de Scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: white;
+            overflow-x: hidden;
+        }
+        #vanta-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            z-index: -1;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #00f2fe 0%, #4facfe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+            background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
+        }
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background 3D Animado -->
+    <div id="vanta-canvas"></div>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 px-8 py-6 flex justify-between items-center">
+        <div class="text-2xl font-black tracking-tighter">LEAD<span class="text-blue-400">XTRACTOR</span></div>
+        <a href="#waitlist" class="cta-button px-6 py-2 rounded-full font-bold text-sm">ACESSO ANTECIPADO</a>
+    </nav>
+
+    <!-- Hero Section (O Gancho de 3 Segundos) -->
+    <section class="relative h-screen flex flex-col justify-center items-center text-center px-4">
+        <div data-aos="zoom-out" data-aos-duration="1000">
+            <span class="px-4 py-1 rounded-full border border-blue-500 text-blue-400 text-xs font-bold mb-6 inline-block uppercase tracking-widest">
+                🚀 A Revolução da Prospecção Chegou
+            </span>
+            <h1 class="text-6xl md:text-8xl font-black leading-tight mb-6">
+                Pare de procurar.<br>
+                <span class="gradient-text">Comece a extrair.</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10">
+                O LeadXtractor transforma a internet em sua maior base de dados. Encontre clientes ideais, analise tendências e domine seu mercado em segundos.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#waitlist" class="cta-button px-10 py-4 rounded-xl font-bold text-lg">QUERO GARANTIR MINHA VAGA</a>
+                <a href="#features" class="px-10 py-4 rounded-xl font-bold text-lg border border-gray-600 hover:bg-gray-800 transition">Saber Mais</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: O Problema vs Solução (Scroll Motion) -->
+    <section id="features" class="py-24 px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="glass p-8" data-aos="fade-up" data-aos-delay="100">
+                <div class="text-4xl mb-4">🎯</div>
+                <h3 class="text-2xl font-bold mb-3">Prospecção Laser</h3>
+                <p class="text-gray-400">Não perca tempo com leads frios. Extraia contatos segmentados por nicho, região e comportamento.</p>
+            </div>
+
+            <div class="glass p-8" data-aos="fade-up" data-aos-delay="200">
+                <div class="text-4xl mb-4">📈</div>
+                <h3 class="text-2xl font-bold mb-3">Análise de Tendências</h3>
+                <p class="text-gray-400">Identifique o que seus concorrentes estão fazendo e onde as oportunidades de mercado estão surgindo.</p>
+            </div>
+
+            <div class="glass p-8" data-aos="fade-up" data-aos-delay="300">
+                <div class="text-4xl mb-4">⚡</div>
+                <h3 class="text-2xl font-bold mb-3">Velocidade Escalonável</h3>
+                <p class="text-gray-400">O que levava dias de pesquisa manual, agora acontece em segundos. Automatize sua entrada no mercado.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Section 3: Mockup do App (Visual Impact) -->
+    <section class="py-20 px-8">
+        <div class="max-w-6xl mx-auto glass p-4 md:p-10" data-aos="zoom-in">
+            <div class="text-center mb-10">
+                <h2 class="text-4xl font-bold">Interface Intuitiva, <span class="text-blue-400">Poder Absoluto.</span></h2>
+            </div>
+            <!-- Imagem do App -->
+            <div class="relative group">
+                <img src="https://via.placeholder.com/1200x600/111/4facfe?text=Print+da+Tela+do+LeadXtractor" alt="Dashboard LeadXtractor" class="rounded-lg shadow-2xl border border-gray-700 transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-blue-500/10 rounded-lg pointer-events-none"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Call to Action Final (Waitlist) -->
+    <section id="waitlist" class="py-32 px-8 text-center relative">
+        <div class="max-w-3xl mx-auto" data-aos="fade-up">
+            <h2 class="text-5xl font-black mb-6">Prepare-se para o <span class="gradient-text">Next Level.</span></h2>
+            <p class="text-gray-400 text-xl mb-10">As vagas para a fase Beta serão limitadas. Entre na lista de espera e receba a notificação de abertura com desconto exclusivo.</p>
+            
+            <form class="flex flex-col md:flex-row gap-4 justify-center">
+                <input type="email" placeholder="Seu melhor e-mail" class="px-6 py-4 rounded-xl bg-gray-900 border border-gray-700 text-white w-full md:w-96 focus:outline-none focus:border-blue-500 transition">
+                <button class="cta-button px-8 py-4 rounded-xl font-bold">QUERO MEU ACESSO</button>
+            </form>
+            <p class="mt-6 text-sm text-gray-500">Sua privacidade é importante. Não enviamos spam.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 text-center border-t border-gray-900 text-gray-600 text-sm">
+        &copy; 2023 LeadXtractor. Todos os direitos reservados.
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Three.js (Necessário para Vanta) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <!-- Vanta.js (Efeito 3D de fundo) -->
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        // Inicializa Animações de Scroll
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        // Inicializa Fundo 3D (Efeito Net)
+        VANTA.NET({
+            el: "#vanta-canvas",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x4facfe,
+            backgroundColor: 0x0a0a0a,
+            points: 12.00,
+            maxPoints: 20.00,
+             connectingDots: 0,
+            lineWidth: 1,
+            color2: null,
+            depth: 0,
+            spacing: 15
+        });
+    </script>
+</body>
+</html>
